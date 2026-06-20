@@ -70,7 +70,7 @@ Top Run Scorers
 Leading Wicket Takers
 Top Fielders
 Player of the Match Leaders
-Season-wise Player Rankings (Ribbon Chart)
+Season-wise Player Rankings 
 3. Match Insights Dashboard
 Toss Impact Analysis
 Highest and Lowest Team Scores
